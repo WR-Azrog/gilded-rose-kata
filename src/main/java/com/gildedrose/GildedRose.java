@@ -7,6 +7,16 @@ class GildedRose {
         this.items = items;
     }
 
+    public boolean isConjured (String name) {
+        return (name.contains("Conjured"));
+    }
+    public boolean isOutdated (Integer sellIn) {
+        return sellIn < 0;
+    }
+    public void addQuality(){
+
+    }
+
     public void updateQuality() {
         for (int i = 0; i < items.length; i++) {
             //Check uniquement pour le brie
@@ -16,7 +26,7 @@ class GildedRose {
                     if (!items[i].name.equals("Sulfuras, Hand of Ragnaros")) {
                         items[i].quality = items[i].quality - 1;
                     }
-                    if (items[i].name.charAt(0) == 'C' && items[i].name.charAt(1) == '8') {
+                    if (isConjured(items[i].name)) {
                         items[i].quality = items[i].quality - 1;
                     }
                 }
@@ -51,7 +61,7 @@ class GildedRose {
                             if (!items[i].name.equals("Sulfuras, Hand of Ragnaros")) {
                                 items[i].quality = items[i].quality - 1;
                             }
-                            if (items[i].name.charAt(0) == 'C' && items[i].name.charAt(1) == '8') {
+                            if (isConjured(items[i].name)) {
                                 items[i].quality = items[i].quality - 1;
                             }
                         }
