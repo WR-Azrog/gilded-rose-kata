@@ -10,6 +10,7 @@ class GildedRoseTest {
 
     @Test
     void foo() {
+        //PLEASE PUT C8 FRONT OF ITEM CONJURED TO BE TRAITED AS EXPECTED
         Item[] items = new Item[] { new Item("Bannane", 2, 2) };
         GildedRose app = new GildedRose(items);
         app.updateQuality();
